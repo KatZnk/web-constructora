@@ -275,7 +275,11 @@
                     <p class="matricula">License No. 4471 — EIN 12-3456789</p>
                 </div>
 
+<<<<<<< HEAD
                 <form class="quote-form" name="contacto-constructora" method="POST" data-netlify="true" novalidate>
+=======
+                <form class="quote-form" novalidate>
+>>>>>>> 03fe800ec0294fbfc83fc1cd8a2e023991b3c036
                     <div class="form-row">
                         <div class="form-group">
                             <label for="name" class="form-label">Name</label>
@@ -356,14 +360,20 @@
         });
 
         const quoteForm = document.querySelector('.quote-form');
+<<<<<<< HEAD
 
         quoteForm.addEventListener('submit', (event) => {
             event.preventDefault(); 
             
+=======
+        quoteForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+>>>>>>> 03fe800ec0294fbfc83fc1cd8a2e023991b3c036
             if (!quoteForm.checkValidity()) {
                 quoteForm.reportValidity();
                 return;
             }
+<<<<<<< HEAD
 
             const formData = new FormData(quoteForm);
 
@@ -385,3 +395,12 @@
 
 </body>
 </html>
+=======
+            document.getElementById('modal-confirmation').showModal();
+            quoteForm.reset();
+        });
+    </script>
+
+</body>
+</html>
+>>>>>>> 03fe800ec0294fbfc83fc1cd8a2e023991b3c036
